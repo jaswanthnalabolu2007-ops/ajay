@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "Courier New", Courier, monospace;
+  --color-elegant-bg: #050505;
+  --color-elegant-surface: #080808;
+  --color-elegant-border: #1a1a1a;
+  --color-elegant-accent: #00ff9f;
+  --color-elegant-secondary: #ff007f;
+  --color-elegant-text: #e0e0e0;
+  --color-elegant-muted: #666;
+}
+
+@layer base {
+  body {
+    @apply bg-elegant-bg text-elegant-text font-mono;
+  }
+}
